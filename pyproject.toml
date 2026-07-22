@@ -1,0 +1,10 @@
+[project]
+name = "ragidx-cli"
+version = "0.1.0"
+description = "Keyword index over local notes with a SQLite backend"
+authors = [{ name = "euladau-saovanyeu-hp95" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+ragidx = "ragidx.cli:main"
